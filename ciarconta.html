@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Login e Produto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TELA 2: CRIAR CONTA -->
+    <div id="tela-cadastro" class="container escondido">
+        <h2>Criar Nova Conta</h2>
+        <form onsubmit="event.preventDefault(); alternarTela('tela-login')">
+            <div class="campo">
+                <label>Nome Completo</label>
+                <input type="text" placeholder="Seu nome" required>
+            </div>
+            <div class="campo">
+                <label>E-mail</label>
+                <input type="email" placeholder="seu@email.com" required>
+            </div>
+            <div class="campo">
+                <label>Senha</label>
+                <input type="password" placeholder="Crie uma senha" required>
+            </div>
+            <button type="submit" class="btn-principal">Cadastrar</button>
+        </form>
+        <p class="mudar-tela">Já tem conta? <span onclick="alternarTela('tela-login')">Faça Login</span></p>
+    </div>
+
+
+    <script>
+        function alternarTela(idTela) {
+            document.getElementById('tela-login').classList.add('escondido');
+            document.getElementById('tela-cadastro').classList.add('escondido');
+            document.getElementById('tela-produto').classList.add('escondido');
+            
+            document.getElementById(idTela).classList.remove('escondido');
+        }
+    </script>
+</body>
+
+<style>
+
+</style>
+
+
+
+</html>
